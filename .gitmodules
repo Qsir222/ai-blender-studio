@@ -1,0 +1,15 @@
+[submodule "upstream/dream-loop"]
+	path = upstream/dream-loop
+	url = https://github.com/achimala/dream-loop.git
+[submodule "upstream/capybala-bpy-skill"]
+	path = upstream/capybala-bpy-skill
+	url = https://github.com/capybala18/capybala-bpy-skill.git
+[submodule "upstream/arjun-blender-skills"]
+	path = upstream/arjun-blender-skills
+	url = https://github.com/arjun988/blender-skills.git
+[submodule "upstream/el4cteo-blender-skills"]
+	path = upstream/el4cteo-blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
+[submodule "upstream/mcp-for-blender"]
+	path = upstream/mcp-for-blender
+	url = https://github.com/ahujasid/mcp-for-blender.git
